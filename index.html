@@ -382,7 +382,7 @@ function grid(){
   $('filters').innerHTML=FAM.map(f=>`<button data-f="${f[0]}" aria-pressed="${f[0]===fam}">${f[1]}</button>`).join('');
   $('filters').querySelectorAll('button').forEach(b=>b.onclick=()=>{fam=b.dataset.f;grid()});
   $('grid').innerHTML=ORDER.map(i=>[M[i],i]).filter(([m])=>fam==='all'||m[3]===fam).map(([m,i])=>`<article class="card">
-   <div class="ph"><img src="a/${m[8]}.webp" alt="عدسة ${esc(m[0])} " loading="lazy"><span class="tag" style="background:${FX[m[4]]||'#e8177d'}">${esc(m[4])}</span></div>
+   <div class="ph"><img src="a/${m[8]}.webp?v=3" alt="عدسة ${esc(m[0])} " loading="lazy"><span class="tag" style="background:${FX[m[4]]||'#e8177d'}">${esc(m[4])}</span></div>
    <div class="cb"><h3>${esc(m[0])}</h3>${m[1]||m[2]?`<div class="meta">${[m[1],m[2]?'Ø '+m[2]+' mm':''].filter(Boolean).map(esc).join(' · ')}</div>`:''}
    <p><span class="sw" style="background:${m[7]}"></span>${esc(m[5])}</p>
    <p><b>يليق على:</b> ${esc(m[6])}</p>
@@ -404,7 +404,7 @@ grid();
 {
   const SH=[1,6,3,4,0,5,8,2,7];let cur=-1,tm;
   const show=$('show');
-  show.innerHTML=SH.map((i,k)=>`<img src="a/${M[i][8]}.webp" alt="عدسة ${esc(M[i][0])} "${k?' loading="lazy"':''}>`).join('');
+  show.innerHTML=SH.map((i,k)=>`<img src="a/${M[i][8]}.webp?v=3" alt="عدسة ${esc(M[i][0])} "${k?' loading="lazy"':''}>`).join('');
   $('dots').innerHTML=SH.map((i,k)=>`<button type="button" aria-label="${esc(M[i][0])}" style="background-color:${M[i][7]}" data-k="${k}"></button>`).join('');
   const go=k=>{if(k===cur)return;cur=k;show.querySelectorAll('img').forEach((im,j)=>im.classList.toggle('on',j===k));
     $('dots').querySelectorAll('button').forEach((b,j)=>b.setAttribute('aria-pressed',j===k));
