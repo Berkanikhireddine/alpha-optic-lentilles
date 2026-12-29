@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Alpha Optic عدسات ملوّنة</title>
-<meta name="claude:search" content="صفحة بيع مشرقة على خلفية بيضاء لعدسات لاصقة ملوّنة وعلب العدسات عند محل نظارات، مع استمارة لحجز موعد قياس النظر ترسل الطلب عبر واتساب. فيها كل موديلات الألوان بصور محاكاة على وجه موديل، نصيحة لكل لون على البشرة اللي يليق بيها، علب العدسات المتوفرة بصورها وأسعارها، نصائح العناية وطريقة وضع العدسات، وزر طلب عبر واتساب. تشبه متجر مستحضرات تجميل أو كتالوج إلكتروني.">
+<meta name="claude:search" content="صفحة بيع مشرقة على خلفية بيضاء لعدسات لاصقة ملوّنة وعلب العدسات عند محل نظارات، مع استمارة لحجز موعد قياس النظر ترسل الطلب عبر واتساب. فيها كل موديلات الألوان بصور محاكاة ، نصيحة لكل لون على البشرة اللي يليق بيها، علب العدسات المتوفرة بصورها وأسعارها، نصائح العناية وطريقة وضع العدسات، وزر طلب عبر واتساب. تشبه متجر مستحضرات تجميل أو كتالوج إلكتروني.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Tajawal:wght@400;500;700;800&family=Poppins:wght@500;600;700&display=swap">
 <style>
@@ -152,7 +152,7 @@ h2::after{content:"";position:absolute;bottom:0;inset-inline-start:0;width:64px;
 <section class="band" id="top" style="position:relative;overflow:hidden"><div class="wrap hero">
   <div>
     <h1>عدسات ملوّنة <em>تليق بعينيك</em></h1>
-    <p class="hl">20 لون من الطبيعي للجريء.</p>
+    <p class="hl">ألوان من الطبيعي للجريء.</p>
     <p>نظرة جديدة تبان عليك من أول لحظة. اختاري اللون اللي يشبه لشخصيتك، وجرّبيه عندنا في المحل قبل ما تقرّري.</p>
     <div class="cta"><a class="btn pk" href="#models">شوفي الألوان</a><a class="btn ol" href="#book">احجزي موعد قياس</a></div>
   </div>
@@ -160,7 +160,7 @@ h2::after{content:"";position:absolute;bottom:0;inset-inline-start:0;width:64px;
     <span class="iris" aria-hidden="true"></span>
     <span class="blob b1" aria-hidden="true"></span><span class="blob b2" aria-hidden="true"></span>
     <div class="show" id="show"></div>
-    <div class="slbl" id="showLbl" aria-live="polite"><b id="showName">Azul</b><span class="lat" id="showCode">Hi8</span></div>
+    <div class="slbl" id="showLbl" aria-live="polite"><b id="showName">Aqua</b><span class="lat" id="showCode"></span></div>
     <div class="dots" id="dots" role="group" aria-label="اختاري لون"></div>
   </div>
 </div></section>
@@ -272,7 +272,7 @@ form.f{background:var(--pk);border-radius:28px;padding:clamp(18px,3vw,30px);disp
   <p class="sub">ما تحتاجيش تختاري بين النظارة والزين. نقيسولك النظر في المحل ونوجدولك العدسة على قياسك.</p>
   <div class="two">
     <div class="t"><div class="v lat">0.00</div><h3>بلا تصحيح</h3><p>للي نظرها مليح وحابة تبدّل لون عينيها، للمناسبات ولا لكل يوم.</p></div>
-    <div class="t"><div class="v lat">−0.50 → −20.00</div><h3>بالتصحيح</h3><p>تبدّل اللون وتصحّح النظر في نفس الوقت، للي ما تشوفش مليح من بعيد (myopie).</p></div>
+    <div class="t"><div class="v">حسب قياسك</div><h3>بالتصحيح</h3><p>تبدّل اللون وتصحّح النظر في نفس الوقت، للي ما تشوفش مليح من بعيد (myopie).</p></div>
   </div>
 </div></section>
 
@@ -350,28 +350,17 @@ const PRICE={apple:'1200',pink:'700',silver:'700',tube:'500',cupcake:'200',trave
 const WA='213655538324';
 // name, code, dia, family, effect, tone, suits, swatch
 const M=[
-['Snow Grey','KK12','14.20','gray','واضح','رمادي مزرّق بارد','البشرة الفاتحة والقمحية، لوك هادي وراقي','#7f97a3'],
-['Cristal','KK03','14.20','green','طبيعي','أخضر رمادي هادي','كل البشرات، للخدمة ولكل يوم','#8c8f74'],
-['Aurora','KK05','14.20','green','طبيعي','أخضر زيتوني ناعم','البشرة القمحية والسمراء، يفتّح النظرة','#7f8c5e'],
-['Icy','KK11','14.20','gray','غامض','رمادي غامق بارد','البشرة الفاتحة، مع مكياج سموكي','#6c7584'],
-['Honey','KK02','14.00','honey','طبيعي','عسلي دافي','البشرة القمحية والسمراء، طبيعي بزاف على العين البنية','#b07a35'],
-['Haze','K42','14.20','green','ملفت','أخضر عسلي فاتح','البشرة القمحية، للمناسبات والصيف','#a39a42'],
-['Magic Brown','K40','14.20','green','ملفت','أخضر زيتوني بلمسة بنية','البشرة السمراء والقمحية','#8c8240'],
-['Grafite','Hi12','14.20','blue','جريء','بنفسجي مزرّق','البشرة الفاتحة، للسهرات والأعراس','#7c7fd0'],
-['Ocre','Hi2','14.20','honey','طبيعي','بني ذهبي','كل البشرات، للي حابة تبديل خفيف','#a27744'],
-['Quartzo','Hi5','14.00','blue','جريء','بنفسجي رمادي فاتح','السهرات والتصوير','#b4afd0'],
-['Cristal','Hi3','14.20','honey','طبيعي جداً','بني رمادي غامق','العين الكحلة، نظرة أوسع بلون هادي','#5b554a'],
-['Ice','Hi11','14.20','blue','واضح','رمادي مزرّق','البشرة الفاتحة، لوك بارد وأنيق','#8796b0'],
-['Azul','Hi8','14.00','blue','جريء','أزرق قوي','البشرة الفاتحة، للسهرات واللوك الجريء','#1f63c4'],
-['Ambar','Hi4','14.20','gray','راقي','رمادي بنفسجي هادي','البشرة الفاتحة والقمحية','#77707a'],
-['Pony Gray','NS6','14.00','gray','واضح','رمادي فاتح','البشرة الفاتحة، لوك doll eyes','#9aa3ab'],
-['Green','XQF10','14.20','green','طبيعي','أخضر ذهبي','البشرة السمراء والقمحية، يبان منوّر','#7d9a3c'],
-['Gray','MO-11','14.20','green','ملفت','أخضر عسلي بقلب ذهبي','البشرة القمحية، للمناسبات','#9a9a55'],
-['Lime','MO-02','14.20','green','طبيعي','أخضر زيتوني ذهبي','البشرة السمراء، لكل يوم','#8f8a48'],
-['Platinum','B-C','14.20','gray','يكبّر العين','رمادي ذهبي بحافة غامقة','كل البشرات، للتصوير والمناسبات','#9a9080'],
-['Gray B-C','B-C','14.00','gray','ملفت بزاف','رمادي بقلب ذهبي وحافة غامقة','البشرة الفاتحة والقمحية، للمناسبات','#a7a59a']];
+['Perla','','','gray','واضح','رمادي فضي فاتح','البشرة الفاتحة والقمحية، لوك هادي وراقي','#a9b4c8','p_perla'],
+['Aqua','','','blue','جريء','أزرق سماوي','البشرة الفاتحة والقمحية، للصيف والسهرات','#3d8fd1','p_aqua'],
+['Giallo','','','green','طبيعي','أخضر عسلي','البشرة القمحية والسمراء، يفتّح العين البنية','#8f8a3e','p_giallo'],
+['Spice','','','honey','طبيعي جداً','بني فاتح دافي','كل البشرات، تبديل خفيف لكل يوم','#9a6a3c','p_spice'],
+['Green D2','','','green','ملفت','أخضر فيروزي بدورة غامقة','البشرة الفاتحة والقمحية، للمناسبات','#4f9a8f','p_green'],
+['Brown D2','','','honey','طبيعي','بني عسلي بدورة غامقة','العين الكحلة، يكبّر النظرة','#8a5f34','p_brown'],
+['Jade','','','green','ملفت','أخضر يشبي فاتح','البشرة الفاتحة والقمحية، لوك منوّر','#6fa58f','p_jade'],
+['Verde','','','green','طبيعي','أخضر رمادي هادي','كل البشرات، لكل يوم','#6f8f6a','p_verde'],
+['Grey D2','','','gray','يكبّر العين','رمادي بدورة غامقة','كل البشرات، للتصوير والمناسبات','#8c97a6','p_grey']];
 const FX={'طبيعي':'#0fb1c6','طبيعي جداً':'#0fb1c6','واضح':'#6a5cff','ملفت':'#ff8a00','ملفت بزاف':'#ff8a00','جريء':'#e8177d','غامض':'#4b4b63','راقي':'#9b51e0','يكبّر العين':'#ff8a00'};
-const FAM=[['all','الكل'],['honey','عسلي وبني'],['green','أخضر'],['gray','رمادي'],['blue','أزرق وبنفسجي']];
+const FAM=[['all','الكل'],['honey','عسلي وبني'],['green','أخضر'],['gray','رمادي'],['blue','أزرق']];
 // key, name ar, name fr, description, images
 const CASES=[
 ['apple','علبة التفاحة','Étui Pomme','علبة على شكل تفاحة فيها غسّالة أوتوماتيكية للعدسات: تحطي العدسات والمحلول وهي تغسلهم وحدها. فيها علبة العدسات (L/R) وملقط.',['apple_c','apple_o']],
@@ -388,16 +377,16 @@ const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;'
 const pr=v=>v?esc(v)+' دج':'— دج';
 const wa=t=>'https://wa.me/'+WA+'?text='+encodeURIComponent(t);
 let fam='all';
-const ORDER=[12,6,15,0,8,17,14,11,2,9,1,4,18,3,16,13,5,7,19,10];
+const ORDER=[1,6,3,4,2,0,7,5,8];
 function grid(){
   $('filters').innerHTML=FAM.map(f=>`<button data-f="${f[0]}" aria-pressed="${f[0]===fam}">${f[1]}</button>`).join('');
   $('filters').querySelectorAll('button').forEach(b=>b.onclick=()=>{fam=b.dataset.f;grid()});
   $('grid').innerHTML=ORDER.map(i=>[M[i],i]).filter(([m])=>fam==='all'||m[3]===fam).map(([m,i])=>`<article class="card">
-   <div class="ph"><img src="a/m${i}.webp" alt="محاكاة لون عدسة ${esc(m[0])} على وجه موديل" loading="lazy"><span class="tag" style="background:${FX[m[4]]||'#e8177d'}">${esc(m[4])}</span></div>
-   <div class="cb"><h3>${esc(m[0])}</h3><div class="meta">${esc(m[1])} · Ø ${esc(m[2])} mm</div>
+   <div class="ph"><img src="a/${m[8]}.webp" alt="عدسة ${esc(m[0])} " loading="lazy"><span class="tag" style="background:${FX[m[4]]||'#e8177d'}">${esc(m[4])}</span></div>
+   <div class="cb"><h3>${esc(m[0])}</h3>${m[1]||m[2]?`<div class="meta">${[m[1],m[2]?'Ø '+m[2]+' mm':''].filter(Boolean).map(esc).join(' · ')}</div>`:''}
    <p><span class="sw" style="background:${m[7]}"></span>${esc(m[5])}</p>
    <p><b>يليق على:</b> ${esc(m[6])}</p>
-   <div class="row"><a class="btn wa" style="flex:1;text-align:center;justify-content:center" rel="noopener" href="${wa('السلام عليكم، حابة نطلب العدسات الملوّنة '+m[0]+' ('+m[1]+').')}">اطلبيها<span class="xw"> في واتساب</span></a></div></div></article>`).join('');
+   <div class="row"><a class="btn wa" style="flex:1;text-align:center;justify-content:center" rel="noopener" href="${wa('السلام عليكم، حابة نطلب العدسات الملوّنة '+m[0]+(m[1]?' ('+m[1]+')':'')+'.')}">اطلبيها<span class="xw"> في واتساب</span></a></div></div></article>`).join('');
 }
 $('cgrid').innerHTML=CASES.map(c=>`<article class="case"><img class="main" src="a/${c[4][0]}.webp" alt="${esc(c[1])}" loading="lazy">
   ${c[4].length>1?`<div class="thumbs">${c[4].map((s,j)=>`<button aria-pressed="${j===0}" aria-label="صورة ${j+1}" data-s="${s}"><img src="a/${s}.webp" alt="" loading="lazy"></button>`).join('')}</div>`:''}
@@ -413,9 +402,9 @@ grid();
 {const b=$('mnu'),n=$('mainnav');b.addEventListener('click',()=>{const o=n.classList.toggle('open');b.setAttribute('aria-expanded',o)});n.addEventListener('click',e=>{if(e.target.closest('a')){n.classList.remove('open');b.setAttribute('aria-expanded',false)}})}
 // ---- hero showcase + motion
 {
-  const SH=[12,6,15,0,8,17,13,11,2,4];let cur=-1,tm;
+  const SH=[1,6,3,4,0,5,8,2,7];let cur=-1,tm;
   const show=$('show');
-  show.innerHTML=SH.map((i,k)=>`<img src="a/m${i}.webp" alt="عدسة ${esc(M[i][0])} على وجه موديل"${k?' loading="lazy"':''}>`).join('');
+  show.innerHTML=SH.map((i,k)=>`<img src="a/${M[i][8]}.webp" alt="عدسة ${esc(M[i][0])} "${k?' loading="lazy"':''}>`).join('');
   $('dots').innerHTML=SH.map((i,k)=>`<button type="button" aria-label="${esc(M[i][0])}" style="background-color:${M[i][7]}" data-k="${k}"></button>`).join('');
   const go=k=>{if(k===cur)return;cur=k;show.querySelectorAll('img').forEach((im,j)=>im.classList.toggle('on',j===k));
     $('dots').querySelectorAll('button').forEach((b,j)=>b.setAttribute('aria-pressed',j===k));
