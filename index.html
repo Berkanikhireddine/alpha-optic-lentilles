@@ -187,16 +187,17 @@ nav a.on{background:linear-gradient(135deg,#e8177d,#ff5fa2);color:#fff!important
 .card::after,.case::after{content:"";position:absolute;inset:0;border-radius:inherit;padding:1.5px;background:linear-gradient(135deg,rgba(232,23,125,.0),rgba(232,23,125,.0));-webkit-mask:linear-gradient(#000 0 0) content-box,linear-gradient(#000 0 0);-webkit-mask-composite:xor;mask-composite:exclude;transition:background .4s;pointer-events:none}
 .card:hover::after,.case:hover::after{background:linear-gradient(135deg,#e8177d,#0fb1c6)}
 /* ===== footer ===== */
-footer{display:block!important;background:#17121a;color:#cfc6d3!important;padding:0!important;border:0!important;margin-top:0}
+footer{display:block!important;background:linear-gradient(180deg,#fff 0%,#fff0f7 100%);color:var(--mut)!important;padding:0!important;border:0!important;border-top:1px solid rgba(232,23,125,.12)!important;position:relative}
+footer::before{content:"";position:absolute;top:0;inset-inline:0;height:4px;background:linear-gradient(90deg,#e8177d,#ff5fa2,#0fb1c6)}
 footer .fw{max-width:1200px;margin:0 auto;padding:48px max(5vw,16px) 28px;display:grid;grid-template-columns:1.3fr 1fr 1.2fr;gap:32px}
 @media(max-width:760px){footer .fw{grid-template-columns:1fr}}
-footer .fb img{height:44px;background:#fff;border-radius:14px;padding:6px 10px}
-footer .fb p{margin:14px 0 0;color:#a99fae;max-width:34ch}
+footer .fb img{height:46px}
+footer .fb p{margin:14px 0 0;color:var(--mut);max-width:34ch}
 footer .fl{display:flex;flex-direction:column;gap:10px}
-footer .fl b{color:#fff;font-size:16px;margin-bottom:4px}
-footer .fl a{color:#cfc6d3;text-decoration:none;align-self:flex-start}
-footer .fl a:hover{color:#ff5fa2}
-footer .fc{border-top:1px solid rgba(255,255,255,.08);max-width:1200px;margin:0 auto;padding:16px max(5vw,16px) 24px;display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap;font-size:13px;color:#8d8392}
+footer .fl b{color:var(--ink);font-size:16px;margin-bottom:4px}
+footer .fl a{color:var(--ink);text-decoration:none;align-self:flex-start;font-weight:500}
+footer .fl a:hover{color:var(--pink)}
+footer .fc{border-top:1px solid rgba(232,23,125,.12);max-width:1200px;margin:0 auto;padding:16px max(5vw,16px) 24px;display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap;font-size:13px;color:var(--mut)}
 footer .fc a{color:inherit}
 </style>
 <section class="band" id="top" style="position:relative;overflow:hidden"><div class="wrap hero">
