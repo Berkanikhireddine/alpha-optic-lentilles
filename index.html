@@ -419,7 +419,10 @@ const M=[
 ['Brown D2','','','honey','طبيعي','بني عسلي بدورة غامقة','العين الداكنة، يمنح النظرة اتساعاً','#8a5f34','p_brown'],
 ['Jade','','','green','لافت','أخضر يشبي فاتح','البشرة الفاتحة والحنطية، لإطلالة مشرقة','#6fa58f','p_jade'],
 ['Verde','','','green','طبيعي','أخضر رمادي هادئ','جميع البشرات، للاستعمال اليومي','#6f8f6a','p_verde'],
-['Grey D2','','','gray','يكبّر العين','رمادي بدورة غامقة','جميع البشرات، للتصوير والمناسبات','#8c97a6','p_grey']];
+['Grey D2','','','gray','يكبّر العين','رمادي بدورة غامقة','جميع البشرات، للتصوير والمناسبات','#8c97a6','p_grey']],
+['Yellow D2','','','honey','طبيعي','أصفر عسلي بدورة غامقة','البشرة الحنطية والسمراء، للعين البنية','#c8a93a','p_yellow'],
+['Violette','','','gray','لافت','بنفسجي فاتح','البشرة الفاتحة، للمناسبات والتصوير','#9d8fc4','p_violette'],
+['Light Blue','','','blue','واضح','أزرق فاتح بحلقة بنية داخلية','البشرة الفاتحة والحنطية، للإطلالة الهادئة','#8fc3e0','p_lightblue']];
 const FX={'طبيعي':'#0fb1c6','طبيعي جداً':'#0fb1c6','واضح':'#6a5cff','لافت':'#ff8a00','لافت جداً':'#ff8a00','جريء':'#e8177d','غامض':'#4b4b63','راقي':'#9b51e0','يكبّر العين':'#ff8a00'};
 const FAM=[['all','الكل'],['honey','عسلي وبني'],['green','أخضر'],['gray','رمادي'],['blue','أزرق']];
 // key, name ar, name fr, description, images
@@ -438,7 +441,7 @@ const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;'
 const pr=v=>v?esc(v)+' دج':'— دج';
 const wa=t=>'https://wa.me/'+WA+'?text='+encodeURIComponent(t);
 let fam='all';
-const ORDER=[1,6,3,4,2,0,7,5,8];
+const ORDER=[1,6,3,4,2,0,7,5,8,9,10,11];
 function grid(){
   $('filters').innerHTML=FAM.map(f=>`<button data-f="${f[0]}" aria-pressed="${f[0]===fam}">${f[1]}</button>`).join('');
   $('filters').querySelectorAll('button').forEach(b=>b.onclick=()=>{fam=b.dataset.f;grid()});
@@ -482,7 +485,7 @@ grid();
 }
 // ---- hero showcase + motion
 {
-  const SH=[1,6,3,4,0,5,8,2,7];let cur=-1,tm;
+  const SH=[1,6,3,4,0,5,8,2,7,9,10,11];let cur=-1,tm;
   const show=$('show');
   show.innerHTML=SH.map((i,k)=>`<img src="a/${M[i][8]}.webp?v=3" alt="عدسة ${esc(M[i][0])} "${k?' loading="lazy"':''}>`).join('');
   $('dots').innerHTML=SH.map((i,k)=>`<button type="button" aria-label="${esc(M[i][0])}" style="background-color:${M[i][7]}" data-k="${k}"></button>`).join('');
