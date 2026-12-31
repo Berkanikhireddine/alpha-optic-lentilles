@@ -318,6 +318,12 @@ form.f{background:var(--pk);border-radius:28px;padding:clamp(18px,3vw,30px);disp
 .t h3{font-size:24px;margin-top:12px}
 .t p{margin:0;color:var(--mut)}
 </style>
+<section class="band" id="products"><div class="wrap">
+  <h2>منتجات العناية بالعدسات</h2>
+  <p class="sub">محلول العدسات ضروري لتنظيفها وحفظها بين الاستعمالات. اختاري الحجم الذي يناسبك.</p>
+  <div class="cgrid" id="pgrid"></div>
+</div></section>
+
 <section class="band" id="types"><div class="wrap">
   <h2>دون تصحيح أو بمقاس نظرك</h2>
   <p class="sub">لا داعي للاختيار بين النظارة والجمال. نفحص نظرك في المحل ونجهّز لك العدسة حسب مقاسك.</p>
@@ -448,6 +454,16 @@ $('cgrid').innerHTML=CASES.map(c=>`<article class="case"><img class="main" src="
   <div class="cb"><h3>${esc(c[1])}</h3><div class="meta">${esc(c[2])}</div><p>${esc(c[3])}</p>
   <div class="row"><div class="price"><span>السعر</span><b>${pr(PRICE[c[0]])}</b></div><a class="btn wa" rel="noopener" href="${wa('السلام عليكم، أرغب في طلب '+c[1]+' ('+c[2]+') بـ '+PRICE[c[0]]+' دج.')}">اطلبيها</a></div></div></article>`).join('');
 $('cgrid').querySelectorAll('.thumbs button').forEach(b=>b.onclick=()=>{const card=b.closest('.case');card.querySelector('.main').src='a/'+b.dataset.s+'.webp';card.querySelectorAll('.thumbs button').forEach(x=>x.setAttribute('aria-pressed',x===b))});
+const PRO=[
+['aquasoft_gm','Aqua Soft Comfort','350 مل','1500','محلول لتنظيف العدسات وتعقيمها، مناسب للاستعمال اليومي.','pr_aquasoft_gm'],
+['aquasoft_pm','Aqua Soft Comfort','120 مل','1000','محلول لتنظيف العدسات وتعقيمها، مناسب للاستعمال اليومي.','pr_aquasoft_pm'],
+['bio_gm','Bio Soak','360 مل','1500','محلول الكل في واحد للعدسات الناعمة وعدسات السيليكون هيدروجيل.','pr_bio_gm'],
+['bio_pm','Bio Soak','120 مل','900','محلول الكل في واحد للعدسات الناعمة وعدسات السيليكون هيدروجيل.','pr_bio_pm'],
+['jazz_gm','Jazz AquaSensitive','350 مل','1500','محلول متعدد الوظائف مع حمض الهيالورونيك، مناسب للعيون الحساسة ولجميع أنواع العدسات الناعمة.','pr_jazz_gm'],
+['jazz_pm','Jazz AquaSensitive','100 مل','1000','محلول متعدد الوظائف مع حمض الهيالورونيك، مناسب للعيون الحساسة ولجميع أنواع العدسات الناعمة.','pr_jazz_pm'],
+['optifree','Opti-Free Puremoist','300 مل','2700','محلول تنظيف وتعقيم متعدد الاستعمالات، يحافظ على رطوبة العدسة طوال اليوم.','pr_optifree'],
+['eso','ESO Drop','قطرات 15 مل','2000','قطرات للعين تحافظ على توازن الماء الطبيعي للعين، وتحتوي على حمض الهيالورونيك بنسبة 0.2%.','pr_eso']];
+$('pgrid').innerHTML=PRO.map(p=>`<article class="case"><img class="main" src="a/${p[5]}.webp" alt="${esc(p[1])} ${esc(p[2])}" loading="lazy"><div class="cb"><h3>${esc(p[1])}</h3><div class="meta">${esc(p[2])}</div><p>${esc(p[4])}</p><div class="row"><div class="price"><span>السعر</span><b>${pr(p[3])}</b></div><a class="btn wa" rel="noopener" href="${wa('السلام عليكم، أرغب في طلب '+p[1]+' ('+p[2]+') بـ '+p[3]+' دج.')}">اطلبيه</a></div></div></article>`).join('');
 $('careL').innerHTML=CARE.map(c=>`<div class="c${c[0]==='alert'?' w':''}"><i><svg viewBox="0 0 34 34" aria-hidden="true">${ICON[c[0]]}</svg></i><div><h3>${c[1]}</h3><p>${c[2]}</p></div></div>`).join('');
 $('steps').innerHTML=STEPS.map((s,i)=>`<div class="s"><div class="n">${i+1}</div><h3>${s[0]}</h3><p>${s[1]}</p></div>`).join('');
 $('waMain').href=wa('السلام عليكم، أرغب في الاستفسار عن العدسات الملوّنة');
